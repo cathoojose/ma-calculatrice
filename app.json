@@ -3,14 +3,12 @@
     "name": "ma-calculatrice",
     "slug": "ma-calculatrice",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "orientation": "default",  
+    "userInterfaceStyle": "automatic",  
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1e1e2e"  
     },
     "ios": {
       "supportsTablet": true
@@ -18,7 +16,7 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#1e1e2e"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
